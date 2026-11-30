@@ -354,3 +354,51 @@ button:focus {
 .meteo-card strong {
   color: var(--colore-primario);
 }
+
+
+/* NOTIZIE DA TORINO */
+
+#notizie {
+  display: grid;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.notizia-card {
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.6);
+  border-left: 4px solid #435548;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.notizia-card:hover {
+  background-color: #ffffff;
+}
+
+.notizia-data {
+  font-size: 0.85rem;
+  color: #435548;
+  margin: 0 0 8px;
+}
+
+.notizia-card h3 {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.notizia-card a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.notizia-card a:hover {
+  text-decoration: underline;
+}
+
+.notizie-fonte {
+  font-size: 0.85rem;
+  color: #435548;
+  margin-top: 24px;
+}
